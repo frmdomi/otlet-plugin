@@ -10,7 +10,10 @@
   },
   "homepage": "https://otlet.page/use-cases/ai-assistant-bookmarks",
   "privacyPolicyUrl": "https://otlet.page/privacy",
-  "repository":"https://github.com/frmdomi/otlet-plugin",
+  "termsOfServiceUrl": "https://otlet.page/terms",
+  "documentationUrl": "https://otlet.page/use-cases/ai-assistant-bookmarks",
+  "supportUrl": "https://otlet.page/use-cases/ai-assistant-bookmarks",
+  "repository": "https://github.com/frmdomi/otlet-plugin",
   "license": "MIT",
   "keywords": ["bookmarks", "read-later", "notes", "inspiration", "search", "library"]
 }
