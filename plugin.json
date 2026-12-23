@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "otlet",
+  "version": "1.0.0",
+  "description": "Search, read and use what you saved in Otlet: your pages, images, quotes and notes.",
+  "author": {
+    "name": "Otlet",
+    "email": "hello@otlet.page",
+    "url": "https://otlet.page"
+  },
+  "homepage": "https://otlet.page/use-cases/ai-assistant-bookmarks",
+  "repository": "https://github.com/frmdomi/otlet-plugin",
+  "license": "MIT",
+  "keywords": ["bookmarks", "read-later", "notes", "inspiration", "search", "library"]
+}

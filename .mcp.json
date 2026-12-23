@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "otlet": {
+      "type": "http",
+      "url": "https://mcp.otlet.page/mcp"
+    }
+  }
+}
